@@ -1,3 +1,21 @@
+# gobble-getaway
+
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/setidane666/gobble-getaway/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/setidane666/gobble-getaway/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+A turkey escapes becoming Thanksgiving dinner. Run from the farmyard through the barn and the kitchen to the forest gate at 1000 m, outrunning the farmer, dodging falling carving knives, ovens and rolling pumpkins, hiding in hay and bushes, and grabbing corn, pie and feathers on the way.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=2djm05mx&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
+
 # Gobble Getaway — Turkey Escape
 
 A turkey escapes becoming Thanksgiving dinner. Run from the farmyard through the
